@@ -1,0 +1,4 @@
+baseURL = "https://chaos-in-disguise.de/"
+languageCode = "en-us"
+title = "Chaos-in-Disguise (Band)"
+publishDir = "docs"
