@@ -18,6 +18,4 @@ Anchored by tight, driving guitar and bass work and elevated by dark, atmospheri
 
 Lyrically, Chaos in Disguise look beyond everyday clichés. From unraveling the unsolved mysteries of world history in tracks like "Secrets of Time" to exposing the true faces of tyrants hiding behind charming masks, their songs pair critical depth with pure physical energy. For fans of The Amity Affliction and Polaris, this is heavy music with both a brain and a pulse.
 
----
-
 
