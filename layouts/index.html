@@ -9,21 +9,26 @@
     .genre { color: #e11d48; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.85rem; }
     h1 { font-size: 2.5rem; margin: 0.25rem 0 0.5rem; }
     .tagline { color: #cbd5e1; font-size: 1.15rem; margin-bottom: 2rem; }
+
+    .banner { display: block; width: 100%; }
+    .banner img { width: 100%; height: auto; display: block; border-radius: 6px; }
+    @media (max-width: 767px) {
+        .banner img { max-width: 360px; margin: 0 auto; }
+    }
   </style>
 </head>
 <body>
-<header class="site-header">
-    <img src="{{ "images/logo.png" | relURL }}" alt="{{ .Title }} logo" class="band-logo">
+  <header class="site-header">
+    <picture class="banner">
+      <source media="(min-width: 768px)" srcset="{{ "images/logo.png" | relURL }}">
+      <img src="{{ "images/cid.png" | relURL }}" alt="{{ .Title }} logo">
+    </picture>    
   </header>
 
   <p class="genre">{{ .Params.genre }}</p>
   <h1>{{ .Title }}</h1>
   <p class="tagline">{{ .Params.tagline }}</p>
   <main>{{ .Content }}</main>
-
-  <header class="site-header">
-    <img src="{{ "images/spacer.png" | relURL }}" class="spacer">
-  </header>
 
 </body>
 </html>
